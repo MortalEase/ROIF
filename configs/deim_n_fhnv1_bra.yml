@@ -1,0 +1,14 @@
+{
+  "__include__": ["deim_n_fhnv1_baseline.yml"],
+  "output_dir": "runs/deim_n_fhnv1_bra",
+  "DEIM": {"encoder": "ROIFHybridEncoder"},
+  "ROIFHybridEncoder": {
+    "interaction_type": "bra",
+    "interaction_args": {
+      "n_win": 4,
+      "topk": 4,
+      "kv_downsample_mode": "identity",
+      "side_dwconv": 3
+    }
+  }
+}

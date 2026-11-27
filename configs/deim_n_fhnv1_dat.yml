@@ -1,0 +1,15 @@
+{
+  "__include__": ["deim_n_fhnv1_baseline.yml"],
+  "output_dir": "runs/deim_n_fhnv1_dat",
+  "DEIM": {"encoder": "ROIFHybridEncoder"},
+  "ROIFHybridEncoder": {
+    "interaction_type": "dat",
+    "interaction_args": {
+      "q_size": [20, 20],
+      "n_groups": 4,
+      "stride": 2,
+      "use_pe": true,
+      "dwc_pe": true
+    }
+  }
+}

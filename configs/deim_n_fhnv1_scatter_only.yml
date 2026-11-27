@@ -1,0 +1,12 @@
+{
+  "__include__": [
+    "deim_n_fhnv1_roif.yml"
+  ],
+  "output_dir": "runs/deim_n_fhnv1_scatter_only",
+  "ROIFHybridEncoder": {
+    "roi_args": {
+      "roi_mode": "topk",
+      "interaction_mode": "scatter_only"
+    }
+  }
+}

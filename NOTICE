@@ -1,0 +1,15 @@
+ROIF
+Copyright 2026 Xiangyu Qi
+
+Original ROIF contributions are licensed under the Apache License, Version 2.0.
+See LICENSE for the full license text.
+
+The encoder forward pass in integrations/deim.py is adapted from DEIM,
+whose source identifies D-FINE as its upstream source. The adaptation
+replaces the interaction block at selected feature levels and retains
+input projection and the FPN/PAN pathway.
+
+Copyright (c) 2024 The DEIM Authors. All Rights Reserved.
+Copyright (c) 2024 D-FINE Authors. All Rights Reserved.
+
+See THIRD_PARTY_NOTICES.md for source attribution and external dependencies.

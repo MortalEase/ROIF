@@ -1,0 +1,7 @@
+{
+  "__include__": ["deim_n_fhnv1_roif.yml"],
+  "output_dir": "runs/deim_n_fhnv1_roif_d256",
+  "ROIFHybridEncoder": {
+    "roi_args": {"attn_dim": 256}
+  }
+}

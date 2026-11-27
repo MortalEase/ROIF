@@ -1,0 +1,7 @@
+{
+  "__include__": ["deim_n_fhnv1_roif.yml"],
+  "output_dir": "runs/deim_n_fhnv1_roif_d64",
+  "ROIFHybridEncoder": {
+    "roi_args": {"attn_dim": 64}
+  }
+}

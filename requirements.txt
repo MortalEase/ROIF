@@ -1,0 +1,6 @@
+# Copyright 2026 Xiangyu Qi
+# Core dependency for Python 3.10.
+# Segmentation and classification experiments use PyTorch 2.7.0 in the U-Bench environment.
+torch==2.3.0
+# Parses the example configurations. Install host dependencies separately.
+PyYAML==6.0.3

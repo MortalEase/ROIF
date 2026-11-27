@@ -1,0 +1,41 @@
+{
+  "__include__": [
+    "deim_n_fhnv1_baseline.yml"
+  ],
+  "output_dir": "runs/deim_n_fhnv1_roif",
+  "DEIM": {
+    "backbone": "HGNetv2",
+    "encoder": "ROIFHybridEncoder",
+    "decoder": "DFINETransformer"
+  },
+  "ROIFHybridEncoder": {
+    "in_channels": [
+      512,
+      1024
+    ],
+    "feat_strides": [
+      16,
+      32
+    ],
+    "hidden_dim": 128,
+    "use_encoder_idx": [
+      1
+    ],
+    "num_encoder_layers": 1,
+    "nhead": 8,
+    "dim_feedforward": 512,
+    "dropout": 0,
+    "enc_act": "gelu",
+    "expansion": 0.34,
+    "depth_mult": 0.5,
+    "act": "silu",
+    "interaction_type": "roif",
+    "roi_args": {
+      "roi_mode": "topk",
+      "roi_size": 9,
+      "roi_scale": 0.35,
+      "topk_k": 2,
+      "use_peg": false
+    }
+  }
+}
